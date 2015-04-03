@@ -10,21 +10,12 @@
 Generar documentación libre (licencia CC-BYSA) y descripciones de hardware libres (licencia GPL) que puedan ser usadas como Objetos Virtuales de Aprendizaje (OVA's) para facilitar el desarrollo de la asignatura digitales II en la Universidad Distrital que además puedan ser usados por cualquier institución educativa o persona interesada en el aprendizaje o enseñanza de sistemas digitales con el lenguaje de descripción de hardware Verilog y herramientas Software Libre (OpenSource).
 
 # Objetivos Especificos #
-<a href='Hidden comment: 
-* Incentivar el uso de Software Libre para Electrónica, !OpenSource Hardware y Free  Hardware Desingn en la Universidad Distrital.
-NOTA: No medible
-'></a>
+<a href='Hidden comment: * Incentivar el uso de Software Libre para Electrónica, !OpenSource Hardware y Free  Hardware Desingn en la Universidad Distrital.
+NOTA: No medible'></a>
   * Desarrollar el contenido de la asignatura digitales II relacionado con lenguajes de descripción de hardware usando herramientas de Software Libre.
   * Desarrollar el contenido de la asignatura digitales II relacionado con lenguajes de descripción de hardware usando Verilog en vez de VHDL.
   * Desarrollar el proyecto de laboratorio  de la asignatura digitales II mediante la descripción en Verilog del diseño de un sencillo microprocesador CISC
-<a href='Hidden comment: 
-nota: puede ser el del profe muñoz o tal vez el de gajski
-* Liberar con licencia CC-BYSA el material acadéico (OVA"s) usado como apoyo para enseñar la asignatura:
-NOTA: no hay claridad del tema legal, de momento no se hace
-* Diapositivas profesor Miguel Melgarejo
-* Diseño microprocesador CISC y RISC profesor Muñoz
-* Laboratorios profesor Gaona
-'></a>
+<a href='Hidden comment: nota: puede ser el del profe muñoz o tal vez el de gajski * Liberar con licencia CC-BYSA el material acadéico (OVA"s) usado como apoyo para enseñar la asignatura: NOTA: no hay claridad del tema legal, de momento no se hace * Diapositivas profesor Miguel Melgarejo * Diseño microprocesador CISC y RISC profesor Muñoz * Laboratorios profesor Gaona'></a>
   * Acordar con el profesor Miguel Melgarejo ejemplos alternativos a las las descripciones VHDL existentes en las diapositivas de las sesiones teóricas 3 y 4, describirlos y publicarlos con licencia GPL.
   * Generar OVAs derivados de las diapositivas de las sesiones teóricas 3 y 4 del profesor Miguel Melgarejo usando ejemplos alternativos acordados, con enfasis en Verilog en vez de VHDL y haciendo diagramas e imágenes propias (no usar las del profesor pero si recrearlas).
   * Generar documentación de instalación y uso de herramientas de Software Libre relacionadas con Verilog y FPGA's para sistema operativo Linux
@@ -45,11 +36,13 @@ _Incentivar la creación y liberación de diseños de hardware que puedan conver
 ## Proyecto ##
   * Convergencia de intereses en asignatura digitales II, capítulo circuits and systems IEEE UD y altaimpedancia.org
   * No se conoce material libre en español con las características del que se espera generar y liberar.
+
 ## Uso del lenguaje Verilog ##
   * La asignatura digitales II se convertirá en Análisis y Diseño de Microprocesadores, SUN Microsistems ha liberado bajo licencia GPL (OpenSource Hardware) la descripción de hardware escrita en lenguaje Verilog del microprocesador Ultra SPARC T2 ahora conocida con el nombre de OpenSPARC, el primer y único procesador RISC multihilo de 64bit con 8 nucleos que es totalmente OpenSource Hardware y que está acompañado de documentación y herramientas que facilitan la investigación y desarrollo sobre el mismo, gracias a trabajo de voluntarios independientes y de acuerdos de colaboración como el existente entre SUN y Xilinix existen variables más sencillas de este procesador que son faciles de sintetizar en tecnología FPGA usando kits de desarrollo que ya son ofrecidos en el mercado y principalmente por las universidades parte de "OpenSPARC University Program"
   * Hay grandes posibilidades para desarrollar trabajos de grado relacionados con el microprocesador OpenSPARC.
   * Es el lenguaje de descripción de hardware que tiene mayor soporte y popularidad entre la comunidad Software Libre
   * Su sintaxis es menos compleja que la de VHDL y facilita un aprendizaje rápido de la misma
+
 ## Uso Software Libre ##
   * El estudio y modificación del software en ambientes académicos es algo deseable
   * Los estudiantes, profesores y grupos de investigación podrán modificar y mejorar el software o crear software nuevo a partir del existente
@@ -73,10 +66,12 @@ Todos los entregables serán publicados en el repositorio de altaimpedancia.org 
 ## Teoria ##
   * Descripciones en Verilog de lecciones 3 y 4.
   * OVA para las lecciones 3 y 4 con énfasis en Verilog en vez de VHDL
+
 ## Laboratorio ##
   * Tutoriales de uso de Software Libre (Linux y Verilog)
   * Descripción en Verilog de un microprocesador CISC sencillo
   * Laboratorios desarrollados con Verilog en vez de VHDL
+
 ## IEEE ##
   * Artículo sobre verilog y Software Libre escrito en Latex
 
