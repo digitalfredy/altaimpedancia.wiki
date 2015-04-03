@@ -20,6 +20,7 @@ El formato usado es _Número de diapositiva: Ejemplo alternativo_
 
 ## Estudio/Revisión ##
 En esta sección revisaré las diapositivas con el ánimo de estudiarlas y revisar que trabajo derivado se generará
+
 | diapositiva(s) | notas | trabajo derivado |
 |:---------------|:------|:-----------------|
 | 1 | Presentación | presentación altaimpedancia con credito trabajo derivado |
