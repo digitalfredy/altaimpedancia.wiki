@@ -1,10 +1,5 @@
-
+**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code)
 ---
-
-**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](http://code.google.com/p/altaimpedancia/source/browse/#svn/trunk/ld2ud/code) | [Wiki](http://code.google.com/p/altaimpedancia/w/list?q=label:ld2ud)
-
----
-
 
 Desafortunadamente no hay una forma unificada de pasar el .bit a la FPGA por que los fabricantes de boards no tienen buenas prácticas y .... en esta página expondremos como hacerlo en las boards que tengamos acceso.
 
