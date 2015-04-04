@@ -1,4 +1,4 @@
-Ejemplo compilar Laboratorio1\_Lab.v http://code.google.com/p/altaimpedancia/source/browse/#svn/trunk/ld2ud/code (este modulo usa AndOperadorBitABit\_Funcional, AndOperadorCondicional\_Funcional ... que se pasan como argumento
+Ejemplo compilar Laboratorio1\_Lab.v https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code (este modulo usa AndOperadorBitABit\_Funcional, AndOperadorCondicional\_Funcional ... que se pasan como argumento
 ```
 $  iverilog -o Laboratorio1_Lab.vvp Laboratorio1_Lab.v AndOperadorBitABit_Funcional.v AndOperadorCondicional_Funcional.v AndUsandoNand_Estructural.v XorOperadorBitABit_Funcional.v XorOperadorCondicional_Funcional.v XorUsandoNand_Estructural.v RotaIzquierda2Bits.v DesplazaDerecha2Bits.v
 ```
