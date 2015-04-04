@@ -1,8 +1,4 @@
-
----
-
-**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](http://code.google.com/p/altaimpedancia/source/browse/#svn/trunk/ld2ud/code) | [Wiki](http://code.google.com/p/altaimpedancia/w/list?q=label:ld2ud)
-
+**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code)
 ---
 
 Para saber rápidamente si los módulos o primitivas de hardware que hemos descrito funcionan es necesaria una simulación en el tiempo, el proceso para obtener dicha simulación es el siguiente:
@@ -15,14 +11,14 @@ Para saber rápidamente si los módulos o primitivas de hardware que hemos descr
 ## Ejemplo1 - Laboratorio primitivas nativas AND y OR ##
 El lenguaje Verilog entre sus primitivas nativas incluye las compuertas, este ejemplo ilustra la creación de un Laboratorio de pruebas (Test Bench) para las primitivas AND y OR.
 
-  * Este esquema ilustra lo que haremos: [.png](http://altaimpedancia.googlecode.com/svn/trunk/ld2ud/doc/CompuertasAndOr_Lab.png) - [.sch](http://altaimpedancia.googlecode.com/svn/trunk/ld2ud/code/CompuertasAndOr_Lab.sch)(hecho con [gEDA/gschem](http://www.gpleda.org/tools/gschem/index.html))
+  * Este esquema ilustra lo que haremos: [.png](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/doc/CompuertasAndOr_Lab.png) - [.sch](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/CompuertasAndOr_Lab.sch)(hecho con [gEDA/gschem](http://www.gpleda.org/tools/gschem/index.html))
 
-  1. [Usando Emacs escribimos en Verilog](ld2udEscribirVerilog) el Laboratorio de Pruebas: [CompuertasAndOr\_Lab.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/CompuertasAndOr_Lab.v) (Los comentarios al código explican detalles)
-  1. [Compilamos](ld2udCompilarVerilog) el Laboratorio de Prueba para obtener el [.vvp](http://altaimpedancia.googlecode.com/svn/trunk/ld2ud/code/CompuertasAndOr_Lab.vvp):
+  1. [Usando Emacs escribimos en Verilog](ld2udEscribirVerilog) el Laboratorio de Pruebas: [CompuertasAndOr\_Lab.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/CompuertasAndOr_Lab.v) (Los comentarios al código explican detalles)
+  1. [Compilamos](ld2udCompilarVerilog) el Laboratorio de Prueba para obtener el [.vvp](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/CompuertasAndOr_Lab.vvp):
 ```
 $ iverilog -o CompuertasAndOr_Lab.vvp CompuertasAndOr_Lab.v
 ```
-  1. Ejecutamos la simulación para obtener el [.vcd](http://altaimpedancia.googlecode.com/svn/trunk/ld2ud/code/CompuertasAndOr_Lab.vcd):
+  1. Ejecutamos la simulación para obtener el [.vcd](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/CompuertasAndOr_Lab.vcd):
 ```
 $ ./CompuertasAndOr_Lab.vvp
 VCD info: dumpfile CompuertasAndOr_Lab.vcd opened for output.
