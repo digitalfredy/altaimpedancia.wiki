@@ -1,10 +1,5 @@
-
+**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code) | [Wiki](http://code.google.com/p/altaimpedancia/w/list?q=label:ld2ud)
 ---
-
-**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](http://code.google.com/p/altaimpedancia/source/browse/#svn/trunk/ld2ud/code) | [Wiki](http://code.google.com/p/altaimpedancia/w/list?q=label:ld2ud)
-
----
-
 
 ## Presentación ##
 En esta página es una referencia del desarrollo del [Taller1](http://altaimpedancia.googlecode.com/svn/trunk/ld2ud/doc/Taller1.pdf) (Profesor Andres Gaona, año 2009) del laboratorio de la asignatura digitales II de la Universidad Distrital Francisco José de Caldas usando Verilog y Software Libre.
@@ -18,16 +13,16 @@ En esta página es una referencia del desarrollo del [Taller1](http://altaimpeda
 ## Desarrollo ##
 | **Descripción** | **Archivo** | **Notas** |
 |:-----------------|:------------|:----------|
-| Modelo Funcional AND | [AndOperadorBitABit\_Funcional.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/AndOperadorBitABit_Funcional.v) | Usado operador and bit a bit |
-| Modelo Funcional AND | [AndOperadorCondicional\_Funcional.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/AndOperadorCondicional_Funcional.v) | Usado operador condicional |
-| Modelo Funcional XOR | [XorOperadorBitABit\_Funcional.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/XorOperadorBitABit_Funcional.v) | Usado operador xor bit a bit |
-| Modelo Funcional XOR | [XorOperadorCondicional\_Funcional.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/XorOperadorCondicional_Funcional.v) | Usado operador condicional |
-| Modelo Estructural AND | [AndUsandoNand\_Estructural.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/AndUsandoNand_Estructural.v) | Usada primitiva nand |
-| Modelo Estructural XOR | [XorUsandoNand\_Estructural.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/XorUsandoNand_Estructural.v) | Usada primitiva nand |
-| Rotador de 2 bits a izquierda | [RotaIzquierda2Bits.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/RotaIzquierda2Bits.v) | Usada concatenación |
-| Desplazador de 2 bits a derecha | [DesplazaDerecha2Bits.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/DesplazaDerecha2Bits.v) | Intento de uso de operador que desplaza, no funciona simulación |
-| Laboratorio (Test Bench) Taller1 | [Laboratorio1\_Lab.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/Laboratorio1_Lab.v) | Referencia [ld2udSimularVerilog](ld2udSimularVerilog) |
-| Simulación Taller1 | [Laboratorio1\_Lab.vcd](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/Laboratorio1_Lab.vcd) | Referencia [ld2udSimularVerilog](ld2udSimularVerilog) |
+| Modelo Funcional AND | [AndOperadorBitABit\_Funcional.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/AndOperadorBitABit_Funcional.v) | Usado operador and bit a bit |
+| Modelo Funcional AND | [AndOperadorCondicional\_Funcional.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/AndOperadorCondicional_Funcional.v) | Usado operador condicional |
+| Modelo Funcional XOR | [XorOperadorBitABit\_Funcional.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/XorOperadorBitABit_Funcional.v) | Usado operador xor bit a bit |
+| Modelo Funcional XOR | [XorOperadorCondicional\_Funcional.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/XorOperadorCondicional_Funcional.v) | Usado operador condicional |
+| Modelo Estructural AND | [AndUsandoNand\_Estructural.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/AndUsandoNand_Estructural.v) | Usada primitiva nand |
+| Modelo Estructural XOR | [XorUsandoNand\_Estructural.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/XorUsandoNand_Estructural.v) | Usada primitiva nand |
+| Rotador de 2 bits a izquierda | [RotaIzquierda2Bits.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/RotaIzquierda2Bits.v) | Usada concatenación |
+| Desplazador de 2 bits a derecha | [DesplazaDerecha2Bits.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/DesplazaDerecha2Bits.v) | Intento de uso de operador que desplaza, no funciona simulación |
+| Laboratorio (Test Bench) Taller1 | [Laboratorio1\_Lab.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/Laboratorio1_Lab.v) | Referencia [ld2udSimularVerilog](ld2udSimularVerilog) |
+| Simulación Taller1 | [Laboratorio1\_Lab.vcd](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/Laboratorio1_Lab.vcd) | Referencia [ld2udSimularVerilog](ld2udSimularVerilog) |
 
 ## Conclusiones ##
   * La práctica se puede hacer usando 100% software libre
