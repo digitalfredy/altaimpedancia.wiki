@@ -1,10 +1,5 @@
-
+**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code)
 ---
-
-**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](http://code.google.com/p/altaimpedancia/source/browse/#svn/trunk/ld2ud/code) | [Wiki](http://code.google.com/p/altaimpedancia/w/list?q=label:ld2ud)
-
----
-
 
 ## Presentación ##
 En esta página es una referencia del desarrollo del [Taller2](http://altaimpedancia.googlecode.com/svn/trunk/ld2ud/doc/Taller2.pdf) (Profesor Andres Gaona, año 2009) del laboratorio de la asignatura digitales II de la Universidad Distrital Francisco José de Caldas usando Verilog y Software Libre.
@@ -16,13 +11,13 @@ En esta página es una referencia del desarrollo del [Taller2](http://altaimpeda
 ## Desarollo ##
 | **Descripción** | **Archivo** | **Notas** |
 |:-----------------|:------------|:----------|
-| Comparador usando decodificador | [Comparador22Numeros6Bit\_Decodificador.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/Comparador22Numeros6Bit_Decodificador.v) |  |
-| Comparador usando multiplexor | [Comparador22Numeros6Bit\_Multiplexor.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/Comparador22Numeros6Bit_Multiplexor.v)|  |
-| Comparador usando compuertas | [Comparador22Numeros6Bit\_Compuertas.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/Comparador22Numeros6Bit_Compuertas.v) | Leer APÉNDICE al final del archivo |
-|  | [Decodificador3a8.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/Decodificador3a8.v) |  |
-|  | [Multiplexor4a1.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/Multiplexor4a1.v)|  |
-| Laboratorio (Test Bench) Taller2 | [Laboratorio2\_Lab.v](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/Laboratorio2_Lab.v) | Referencia [ld2udSimularVerilog](ld2udSimularVerilog) |
-| Simulación Taller2 | [Laboratorio2\_Lab.vcd](http://code.google.com/p/altaimpedancia/source/browse/trunk/ld2ud/code/Laboratorio2_Lab.vcd) | Referencia [ld2udSimularVerilog](ld2udSimularVerilog) |
+| Comparador usando decodificador | [Comparador22Numeros6Bit\_Decodificador.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/Comparador22Numeros6Bit_Decodificador.v) |  |
+| Comparador usando multiplexor | [Comparador22Numeros6Bit\_Multiplexor.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/Comparador22Numeros6Bit_Multiplexor.v)|  |
+| Comparador usando compuertas | [Comparador22Numeros6Bit\_Compuertas.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/Comparador22Numeros6Bit_Compuertas.v) | Leer APÉNDICE al final del archivo |
+|  | [Decodificador3a8.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/Decodificador3a8.v) |  |
+|  | [Multiplexor4a1.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/Multiplexor4a1.v)|  |
+| Laboratorio (Test Bench) Taller2 | [Laboratorio2\_Lab.v](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/Laboratorio2_Lab.v) | Referencia [ld2udSimularVerilog](ld2udSimularVerilog) |
+| Simulación Taller2 | [Laboratorio2\_Lab.vcd](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code/Laboratorio2_Lab.vcd) | Referencia [ld2udSimularVerilog](ld2udSimularVerilog) |
 
 ## Misc ##
 Mi código es 20022005133, sus dígitos son 0,1,2,3 y 5. y para desarrollar el taller usaré estas 22 combinaciones:
