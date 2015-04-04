@@ -1,8 +1,8 @@
-**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code) | [Wiki](http://code.google.com/p/altaimpedancia/w/list?q=label:ld2ud)
+**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code) 
 ---
 
 ## Presentación ##
-En esta página es una referencia del desarrollo del [Taller1](http://altaimpedancia.googlecode.com/svn/trunk/ld2ud/doc/Taller1.pdf) (Profesor Andres Gaona, año 2009) del laboratorio de la asignatura digitales II de la Universidad Distrital Francisco José de Caldas usando Verilog y Software Libre.
+En esta página es una referencia del desarrollo del [Taller1](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/doc/Taller1.pdf) (Profesor Andres Gaona, año 2009) del laboratorio de la asignatura digitales II de la Universidad Distrital Francisco José de Caldas usando Verilog y Software Libre.
 
 ## Enunciados ##
   1. Modele y simule el comportamiento de las compuertas AND y XOR. Los modelos propuestos para tal fin son:
