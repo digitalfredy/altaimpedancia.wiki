@@ -1,14 +1,8 @@
-
----
-
-**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code) | [Wiki](https://github.com/digitalfredy/altaimpedancia/wiki/ld2ud)
-
+**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code)
 ---
 
 # Introduction #
 La lección 3 del profesor Miguel Melgarejo para la asignatura digitales II de Ingeniería Electrónica de la Universidad Distrital Francisco José de Caldas se titula _"Especificación HDL y descripción de circuitos combinacionales"_, el OVA usado para esta lección son unas diapositivas preparadas por el profesor, al no tener explícitamente autorización para uso y copia este material tiene todos los derechos reservados, en reunión celebrada el 28 de agosto de 2009 en el LAMIC el profesor autorizó crear material derivado de estas diapositivas con licencia CC-BY-SA o GPL siempre que se usen ejemplos alternativos y las imágenes sean recreadas en vez de copiadas literalmente.
-
-
 
 ## Ejemplos alternativos ##
 El formato usado es _Número de diapositiva: Ejemplo alternativo_
@@ -16,7 +10,6 @@ El formato usado es _Número de diapositiva: Ejemplo alternativo_
   * 16: en vez de mux un decoder 2 a 4
   * 18: nand en vez de mux
   * 21: nand de 4 entradas con nands de 2
-
 
 ## Estudio/Revisión ##
 En esta sección revisaré las diapositivas con el ánimo de estudiarlas y revisar que trabajo derivado se generará
