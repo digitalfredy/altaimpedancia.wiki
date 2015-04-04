@@ -2,7 +2,7 @@
 ---
 
 ## Presentación ##
-En esta página es una referencia del desarrollo del [Taller2](http://altaimpedancia.googlecode.com/svn/trunk/ld2ud/doc/Taller2.pdf) (Profesor Andres Gaona, año 2009) del laboratorio de la asignatura digitales II de la Universidad Distrital Francisco José de Caldas usando Verilog y Software Libre.
+En esta página es una referencia del desarrollo del [Taller2](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/doc/Taller2.pdf) (Profesor Andres Gaona, año 2009) del laboratorio de la asignatura digitales II de la Universidad Distrital Francisco José de Caldas usando Verilog y Software Libre.
 
 ## Enunciados ##
   1. Tome los dígitos correspondientes a su código de estudiante de la Universidad y forme todas las combinaciones posibles y diferentes de números que se encuentren en el rango de 0–63. El total de combinaciones debe estar entre 22 y 35.
