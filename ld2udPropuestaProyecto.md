@@ -1,10 +1,5 @@
-
+**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](https://github.com/digitalfredy/altaimpedancia/tree/master/ld2ud/code) | [Wiki](https://github.com/digitalfredy/altaimpedancia/wiki/ld2ud)
 ---
-
-**Proyecto ld2ud:** [Inicio](ld2ud) | [Propuesta](ld2udPropuestaProyecto) | [Código](http://code.google.com/p/altaimpedancia/source/browse/#svn/trunk/ld2ud/code) | [Wiki](http://code.google.com/p/altaimpedancia/w/list?q=label:ld2ud)
-
----
-
 
 # Objetivo General #
 Generar documentación libre (licencia CC-BYSA) y descripciones de hardware libres (licencia GPL) que puedan ser usadas como Objetos Virtuales de Aprendizaje (OVA's) para facilitar el desarrollo de la asignatura digitales II en la Universidad Distrital que además puedan ser usados por cualquier institución educativa o persona interesada en el aprendizaje o enseñanza de sistemas digitales con el lenguaje de descripción de hardware Verilog y herramientas Software Libre (OpenSource).
@@ -33,6 +28,7 @@ _"La democratización del conocimiento para garantizar, a nombre de la sociedad 
 _Incentivar la creación y liberación de diseños de hardware que puedan convertirse o ser parte de dispositivos de hardware de fuente abierta._
 
 # Justificaciones Específicas #
+
 ## Proyecto ##
   * Convergencia de intereses en asignatura digitales II, capítulo circuits and systems IEEE UD y altaimpedancia.org
   * No se conoce material libre en español con las características del que se espera generar y liberar.
@@ -63,6 +59,7 @@ _Incentivar la creación y liberación de diseños de hardware que puedan conver
 
 # Entregalbes #
 Todos los entregables serán publicados en el repositorio de altaimpedancia.org con licencias GPL y CC-BYSA.
+
 ## Teoria ##
   * Descripciones en Verilog de lecciones 3 y 4.
   * OVA para las lecciones 3 y 4 con énfasis en Verilog en vez de VHDL
